@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Carrusel: Fabián Kindgard en Maestros</title>
+<style>
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: normal; src: url("../fonts/schola-regular.woff2") format("woff2"); }
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: italic; src: url("../fonts/schola-italic.woff2") format("woff2"); }
+  body { margin: 0; padding: 16px; background: #222; color: #eee; font: 16px/1.4 Georgia, serif; }
+  #laminas { display: flex; flex-wrap: wrap; gap: 12px; }
+  figure { margin: 0; }
+  canvas { width: 270px; height: 338px; display: block; }
+  a { color: #b7bfb0; }
+</style>
+</head>
+<body>
+<p id="estado">Generando…</p>
+<div id="laminas"></div>
+<script src="plantilla.js"></script>
+<script>
+const { M, W, HUESO, SUAVE } = SDM;
+const MES = 'Diciembre 2026';
+const laminas = [
+  // 1. Portada
+  async c => { SDM.fondo(c); SDM.cabecera(c, 'Maestros · Soy de Madera');
+    const img = await SDM.cargarImagen('../img/fabian-kindgard-casa.jpg');
+    SDM.lamina(c, img, 240, 190, 600, 600);
+    SDM.parrafo(c, 'Casa de wood frame · Foto: MADEJUY', 240, 852, 744, 36, SUAVE);
+    SDM.texto(c, 'Fabián Kindgard', M, 1040, 104, HUESO);
+    SDM.texto(c, 'Cada madera tiene su destino', M, 1120, 54, HUESO, 'italic');
+    SDM.pie(c, MES); },
+  // 2. Antes es un árbol
+  async c => { SDM.fondo(c);
+    const img = await SDM.cargarImagen('../img/fabian-kindgard-cielorraso.jpg');
+    SDM.lamina(c, img, 210, 150, 660, 526);
+    SDM.parrafo(c, 'Cielorraso en tono nogal · Foto: MADEJUY', 210, 738, 774, 36, SUAVE);
+    SDM.parrafo(c, '«Una tabla, una madera, antes es un árbol.»', M, 990, W - 2 * M, 64, HUESO);
+    SDM.pie(c, MES); },
+  // 3. Un nudo es una rama
+  async c => { SDM.fondo(c);
+    const img = await SDM.cargarImagen('../img/fabian-kindgard-cielorraso-poste.jpg');
+    SDM.lamina(c, img, 210, 150, 660, 550);
+    SDM.parrafo(c, 'Un tronco como poste · Foto: MADEJUY', 210, 762, 774, 36, SUAVE);
+    SDM.parrafo(c, '«Los troncos tienen detalles importantes, y un nudo es una rama.»', M, 960, W - 2 * M, 64, HUESO);
+    SDM.pie(c, MES); },
+  // 4. La madera y la canción
+  async c => { SDM.fondo(c);
+    const img = await SDM.cargarImagen('../img/fabian-kindgard-guitarra.jpg');
+    SDM.lamina(c, img, 240, 150, 600, 600);
+    SDM.parrafo(c, 'En vivo · Foto: Fabián Kindgard', 240, 812, 744, 36, SUAVE);
+    SDM.parrafo(c, '«A la madera la miro como a un dios encubierto.»', M, 990, W - 2 * M, 64, HUESO);
+    SDM.pie(c, MES); },
+  // 5. Cierre
+  c => { SDM.fondo(c); SDM.cabecera(c, 'Maestros · Soy de Madera');
+    const y = SDM.parrafo(c, 'La entrevista completa a Fabián Kindgard, en soydemadera.com', M, 520, W - 2 * M, 72, HUESO);
+    SDM.filete(c, y + 80);
+    SDM.texto(c, 'Su trabajo: @madejuy', M, y + 190, 44, SUAVE);
+    SDM.texto(c, 'Su música: Fava Kindgard', M, y + 260, 44, SUAVE);
+    SDM.pie(c, MES); },
+];
+SDM.generar(laminas, 'fabian').catch(e => { document.getElementById('estado').textContent = 'Error: ' + e; });
+</script>
+</body>
+</html>
