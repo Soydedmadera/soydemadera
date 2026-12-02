@@ -261,7 +261,7 @@
 <header class="tm-hero">
   <div class="tm-kicker">Biblioteca · Apuntes y notas de estudio</div>
   <h1>Herramientas de corte manuales: Occidente y Japón</h1>
-  <div class="tm-meta">La madera como material, parte VI · PDF de 22 páginas, 17 × 24 cm · Se recibe por correo</div>
+  <div class="tm-meta">La madera como material, parte VI · PDF de 26 páginas, 17 × 24 cm · Se recibe por correo</div>
   <p>Formones y gubias, cepillos y sierras, cada familia vista dos veces: en la tradición occidental, donde el filo se empuja, y en la japonesa, donde casi siempre se tira hacia el cuerpo.</p>
 </header>
 
@@ -270,14 +270,15 @@
   <div class="tm-section-label">Qué es</div>
 
   <article class="tm-perfil">
-    <p>Es la parte VI de <em>La madera como material</em>, el apunte de Soy de Madera sobre maderas argentinas para ebanistería. No es un manual de uso ni de afilado: es un mapa para reconocer cada herramienta, saber cómo se llama en los dos idiomas y entender por qué está hecha así.</p>
+    <p>Es la parte VI de <em>La madera como material</em>, el apunte de Soy de Madera sobre maderas argentinas para ebanistería. No es un manual de uso: es un mapa para reconocer cada herramienta, saber cómo se llama en los dos idiomas y entender por qué está hecha así.</p>
     <p>Las tres secciones siguen el mismo orden: qué norma o qué literatura ordena la nomenclatura, las partes de la herramienta, los tipos de cada tradición, las diferencias de construcción y una tabla de equivalencias. Por ejemplo, por qué el <a href="#g-nomi" class="rs-g">nomi</a> lleva un aro de acero en el mango, por qué una sierra japonesa puede tener la hoja tan delgada, o por qué el cepillo de contrafibra no tiene pariente en Japón.</p>
     <ol class="es-lista">
       <li>Formones y gubias <span>ISO 2729 y los nomi</span></li>
       <li>Cepillos <span>la serie Bailey y los kanna</span></li>
       <li>Sierras <span>el diente, los serruchos y los nokogiri</span></li>
+      <li>Anexo: las piedras de afilar <span>arato, nakato y shiageto</span></li>
     </ol>
-    <p>Trae dieciséis fotos y dibujos con autor y licencia, tres tablas de equivalencias, un glosario de veintiún términos, las personas nombradas y las fuentes, entre ellas la colección del Museo de Herramientas de Carpintería Takenaka, de Kobe.</p>
+    <p>Cada sección cierra con lo que dicen Joseph Moxon (1694) y Peter Nicholson (1812). Trae fotos y dibujos con autor y licencia, entre ellos las partes numeradas de una nokogiri, tres tablas de equivalencias, un glosario de veintisiete términos, las personas nombradas y las fuentes, entre ellas la colección del Museo de Herramientas de Carpintería Takenaka, de Kobe.</p>
   </article>
 
   <div class="tm-section-label">Tres láminas</div>
@@ -297,11 +298,11 @@
     </figure>
   </article>
 
-  <div class="tm-section-label" id="recibir">Recibila por correo</div>
+  <div class="tm-section-label" id="recibir">Recibilos por correo</div>
 
   <article class="tm-perfil">
-    <p>Dejá tu correo y te mandamos el PDF completo. Te llegan dos mails: uno con el enlace a los apuntes y otro para confirmar tu lugar en la lista de Soy de Madera, que avisa cuando hay algo nuevo. Te podés dar de baja cuando quieras.</p>
-    <form id="guia-form" class="es-form" action="FORM_ACTION" method="post">
+    <p>Dejá tu correo y te llega un mail para confirmarlo. Cuando lo confirmás, te mandamos el enlace a los apuntes y quedás en la lista de Soy de Madera, que avisa cuando hay algo nuevo. Te podés dar de baja cuando quieras.</p>
+    <form id="guia-form" class="es-form" action="https://assets.mailerlite.com/jsonp/2730683/forms/205757085030287256/subscribe" method="post">
       <label for="guia-email" class="es-oculto">Tu correo</label>
       <input id="guia-email" type="email" name="fields[email]" required placeholder="tu@correo.com" autocomplete="email">
       <input type="hidden" name="ml-submit" value="1">
@@ -343,7 +344,7 @@
         .then(function (data) {
           if (data && data.success) {
             form.reset();
-            msg.textContent = 'Listo. Revisá tu correo: te llegan el enlace a los apuntes y un mail para confirmar la suscripción (si no los ves, mirá en spam, promociones o notificaciones).';
+            msg.textContent = 'Listo. Revisá tu correo y confirmalo: después de la confirmación te llega el enlace a los apuntes (si no ves el mail, mirá en spam, promociones o notificaciones).';
           } else if (data && data.errors && data.errors.fields && data.errors.fields.email) {
             msg.textContent = 'Revisá el correo: no parece una dirección válida.';
           } else {
