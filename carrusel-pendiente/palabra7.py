@@ -49,7 +49,8 @@ L.append(bloque('Cómo se expresa', [
 
 L.append(bloque('Cómo se mide', [
     ('Siguiendo la fibra, no los anillos. El dibujo de la cara puede ir en una dirección y la fibra en otra.', 42, HUESO),
-    ('Se pasa una punta de trazar que se deja llevar por la fibra, o un marcador de fieltro que corre a lo largo de ella, y se mide cuánto se aparta la línea del canto.', 40, SUAVE)])[0])
+    ('Se pasa una punta de trazar que se deja llevar por la fibra, o un marcador de fieltro que corre a lo largo de ella, y se mide cuánto se aparta la línea del canto.', 40, SUAVE),
+    ('Fuente: R. Bruce Hoadley, Understanding Wood, cap.\u00a04.', 36, SUAVE)])[0])
 
 im, d = fondo(); marco(d)
 y = parr(d, 'Cuánto resiste', M, 310, W - 2 * M, 72, 86, HUESO); filete(d, y + 60)
