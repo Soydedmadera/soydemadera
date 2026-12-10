@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Carrusel: Interiores de la casa japonesa (Morse)</title>
+<style>
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: normal; src: url("../fonts/schola-regular.woff2") format("woff2"); }
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: italic; src: url("../fonts/schola-italic.woff2") format("woff2"); }
+  body { margin: 0; padding: 16px; background: #222; color: #eee; font: 16px/1.4 Georgia, serif; }
+  #laminas { display: flex; flex-wrap: wrap; gap: 12px; }
+  figure { margin: 0; }
+  canvas { width: 270px; height: 338px; display: block; }
+  a { color: #b7bfb0; }
+</style>
+</head>
+<body>
+<p id="estado">Generando…</p>
+<div id="laminas"></div>
+<script src="plantilla.js"></script>
+<script>
+const { M, W, HUESO, SUAVE } = SDM;
+const MES = 'Diciembre 2026';
+const SERIE = 'Apuntes de estudio · Soy de Madera';
+
+// Croquis de línea: planta de un cuarto de seis tatami (4 × 3 módulos de unos 90 cm), sin cuatro esquinas juntas
+function croquisTatami(c, x, y, u) {
+  c.fillStyle = 'rgba(0,0,0,.18)'; c.fillRect(x - 40 + 6, y - 40 + 8, 4 * u + 80, 3 * u + 80);
+  c.fillStyle = SDM.PAPEL; c.fillRect(x - 40, y - 40, 4 * u + 80, 3 * u + 80);
+  const esteras = [[0,0,2,1],[2,0,2,1],[0,1,1,2],[1,1,2,1],[1,2,2,1],[3,1,1,2]];
+  c.strokeStyle = SDM.TINTA; c.lineWidth = 4;
+  for (const [a, b, w, h] of esteras) c.strokeRect(x + a * u, y + b * u, w * u, h * u);
+  c.lineWidth = 7; c.strokeRect(x, y, 4 * u, 3 * u);
+}
+
+const laminas = [
+  // 1. Portada
+  async c => { SDM.fondo(c); SDM.cabecera(c, SERIE);
+    const img = await SDM.cargarImagen('../img/morse-ramma-gojo-148.jpg');
+    const yb = SDM.lamina(c, img, M, 250, 888, 234, 'Ramma tallado de Gojō, fig. 148 · Dibujo: Edward S. Morse, 1886, dominio público');
+    const y = SDM.parrafo(c, 'Interiores de la casa japonesa', M, yb + 230, W - 2 * M, 96, HUESO, '', 1.15);
+    SDM.parrafo(c, 'Los dibujos de Edward S. Morse, 1886', M, y + 100, W - 2 * M, 50, SUAVE);
+    SDM.pie(c, MES); },
+  // 2. Tokonoma
+  async c => { SDM.fondo(c);
+    const img = await SDM.cargarImagen('../img/morse-tokonoma-123.jpg');
+    const yb = SDM.lamina(c, img, 140, 130, 800, 613, 'Sala con tokonoma ancho, fig. 123 · Dibujo: E. S. Morse, 1886');
+    SDM.parrafo(c, 'La madera no lleva pintura, barniz ni aceite: queda como sale del cepillo. Al poste del tokonoma se lo deja casi natural, y cuanto más nudoso, mejor.', M, yb + 110, W - 2 * M, 48, HUESO);
+    SDM.pie(c, MES); },
+  // 3. Tatami
+  c => { SDM.fondo(c);
+    croquisTatami(c, 216, 230, 162);
+    SDM.texto(c, 'Planta de un cuarto de seis tatami', M, 870, 36, SUAVE);
+    SDM.parrafo(c, 'Un tatami mide unos 90 × 180 cm, y el cuarto se proyecta contándolos: decir «un cuarto de seis» ya da sus medidas, 2,7 × 3,7 m.', M, 990, W - 2 * M, 48, HUESO);
+    SDM.pie(c, MES); },
+  // 4. Escalera-armario
+  async c => { SDM.fondo(c);
+    const img = await SDM.cargarImagen('../img/morse-escalera-armario-177.jpg');
+    const yb = SDM.lamina(c, img, 220, 120, 640, 616, 'Escalera-armario de cocina, fig. 177 · Dibujo: E. S. Morse, 1886');
+    SDM.parrafo(c, 'En posadas y casas de campo, la escalera es un mueble: cajones, alacenas y un ropero con la única puerta de bisagra de la casa.', M, yb + 110, W - 2 * M, 48, HUESO);
+    SDM.pie(c, MES); },
+  // 5. Cierre
+  c => { SDM.fondo(c); SDM.cabecera(c, SERIE);
+    const y = SDM.parrafo(c, 'Los apuntes completos, con las figuras 96 a 220 y un glosario, en un PDF de 76 páginas.', M, 470, W - 2 * M, 66, HUESO);
+    SDM.filete(c, y + 80);
+    const y2 = SDM.parrafo(c, 'Llega gratis por correo. Pedilo en soydemadera.com, en Biblioteca.', M, y + 190, W - 2 * M, 48, SUAVE);
+    SDM.pie(c, MES); },
+];
+SDM.generar(laminas, 'morse').catch(e => { document.getElementById('estado').textContent = 'Error: ' + e; });
+</script>
+</body>
+</html>
