@@ -8,7 +8,6 @@
 # Archivos internos del repo que Cloudflare publica igual: no se muestran en el sitio.
 /backend/*     /  301
 /README.md     /  301
-/netlify.toml  /  301
 /.gitignore    /  301
 
 # Página vieja del diccionario, retirada el 17/11/2026: los términos viven en la sección Diccionario del inicio.
@@ -22,3 +21,8 @@
 # Guía de geometría para talla, retirada el 17/11/2026 (sin enlaces ni sitemap; piel vieja).
 /guia_geometria_talla.html  /  301
 /guia_geometria_talla       /  301
+
+# Seminario del Foro de la Madera 2026: postergado a 2027 y retirado del sitio (16/10/2026).
+# Antes estaba solo en netlify.toml, que Cloudflare no lee.
+/seminario_foro_madera_2026.html  /  301
+/seminario_foro_madera_2026       /  301
