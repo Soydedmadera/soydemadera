@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendiente de fibra (slope of grain): qué es, cómo se mide y cuánto resiste | Soy de Madera</title>
+<meta name="description" content="Palabra de taller n.º 7: pendiente de fibra, en inglés slope of grain. Qué es, cómo se expresa y se mide, y cuánta resistencia pierde una pieza de madera según la pendiente.">
+<meta name="author" content="Abel J. Anuzis">
+<link rel="canonical" href="https://soydemadera.com/palabra_de_taller_pendiente_de_fibra">
+<meta property="og:title" content="Palabra de taller n.º 7: pendiente de fibra">
+<meta property="og:description" content="Cuánto se aparta la fibra del largo de la pieza, y cuánto resiste según eso.">
+<meta property="og:image" content="https://soydemadera.com/img/palabra7-1.jpg">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "inLanguage": "es-AR",
+  "isPartOf": {
+    "@id": "https://soydemadera.com/#sitio"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://soydemadera.com/#abel-anuzis",
+    "name": "Abel José Anuzis",
+    "url": "https://soydemadera.com/"
+  },
+  "@type": "Article",
+  "headline": "Pendiente de fibra (slope of grain): qué es, cómo se mide y cuánto resiste",
+  "url": "https://soydemadera.com/palabra_de_taller_pendiente_de_fibra",
+  "image": "https://soydemadera.com/img/palabra7-1.jpg"
+}
+</script>
+<link rel="preload" href="fonts/schola-regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/schola-regular.woff2") format("woff2"); }
+  @font-face { font-family: "Schola SdM"; font-weight: 400; font-style: italic; font-display: swap; src: url("fonts/schola-italic.woff2") format("woff2"); }
+  @font-face { font-family: "Schola SdM"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/schola-bold.woff2") format("woff2"); }
+  *, *::before, *::after { box-sizing: border-box; }
+  /* Misma piel que las entradas de Maestros: una columna de 760 px, verde de tela y hueso */
+  :root {
+    color-scheme: light;
+    --nogal: #ebebe6;
+    --crema: #1c1c1a;
+    --madera-rgb: 45,69,53;
+    --gris-tex: #5f5e58;
+    --linea: #cfcfc8;
+    --siena: #2d4535;
+    --pie: #2d4535;
+    --pie-tinta: #ebe8df;
+    --pie-suave: #b7bfb0;
+    --aviso: #e2e0d6;
+    --texto: "Schola SdM", "Century Schoolbook", "New Century Schoolbook", Georgia, serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --nogal: #191c1a; --crema: #e4e3dd; --madera-rgb: 169,194,174; --gris-tex: #a3a29b; --linea: #2f3431;
+      --siena: #a9c2ae; --pie: #23372a; --pie-tinta: #e6e3da; --pie-suave: #a9b2a2; --aviso: #222723;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --nogal: #191c1a; --crema: #e4e3dd; --madera-rgb: 169,194,174; --gris-tex: #a3a29b; --linea: #2f3431;
+    --siena: #a9c2ae; --pie: #23372a; --pie-tinta: #e6e3da; --pie-suave: #a9b2a2; --aviso: #222723;
+  }
+  body { margin: 0; background: var(--nogal); color: var(--crema); font-family: var(--texto); font-size: 19px; line-height: 1.6; }
+  a { color: var(--siena); text-decoration: none; border-bottom: 1px solid rgba(var(--madera-rgb), 0.4); }
+  a:hover { border-bottom-color: var(--siena); }
+  a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  .volver { max-width: 760px; margin: 0 auto; padding: 1.6rem 1.5rem 0; font-size: .9rem; }
+  header.tm-hero { max-width: 760px; margin: 0 auto; padding: 2.2rem 1.5rem 2.2rem; border-bottom: 1px solid var(--linea); }
+  .tm-kicker, .tm-meta { color: var(--gris-tex); font-size: .95rem; }
+  .tm-kicker { margin-bottom: .6rem; }
+  header.tm-hero > h1 { font-weight: 400; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; margin: 0 0 .8rem; text-wrap: balance; }
+  .tm-meta { margin-bottom: 1.6rem; }
+  .muestra { margin: 0; }
+  .muestra img { display: block; width: 100%; height: auto; }
+  figcaption { font-size: .85rem; line-height: 1.45; margin-top: .5rem; color: var(--gris-tex); }
+  main { max-width: 760px; margin: 0 auto; padding: 1rem 1.5rem 4rem; }
+  .tm-etiqueta { font-size: 1.35rem; margin: 2.8rem 0 .8rem; padding-top: 1.4rem; border-top: 1px solid var(--linea); }
+  article p { margin: 0 0 1rem; }
+  sup a { border-bottom: 0; font-size: .75em; padding: 0 .1em; }
+  sup + sup::before { content: ","; font-size: .75em; }
+  /* Tabla de datos: dos columnas que en el celular pasan a una */
+  dl.datos { margin: 0 0 1rem; display: grid; grid-template-columns: 13rem 1fr; border-top: 1px solid var(--linea); }
+  dl.datos dt, dl.datos dd { margin: 0; padding: .55rem 0; border-bottom: 1px solid var(--linea); }
+  dl.datos dt { color: var(--gris-tex); padding-right: 1rem; }
+  .nota { color: var(--gris-tex); font-size: .92rem; }
+  /* Carta: como las de autos, foto arriba y cuadrícula de datos abajo */
+  .carta { max-width: 440px; margin: 1.2rem auto .8rem; background: var(--aviso); border: 1px solid var(--linea); border-radius: 14px; padding: 1rem 1rem 1.1rem; }
+  .carta-cab, .carta-pie { display: flex; justify-content: space-between; gap: 1rem; font-size: .8rem; color: var(--gris-tex); }
+  .carta h1 { font-weight: 400; font-size: 2.1rem; line-height: 1.1; margin: .7rem 0 .1rem; }
+  .carta-cien { margin: 0 0 .8rem; color: var(--gris-tex); font-size: .95rem; }
+  .carta-foto { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .carta-grilla { display: grid; grid-template-columns: 1fr 1fr; margin: .9rem 0 .8rem; border-top: 1px solid var(--linea); border-left: 1px solid var(--linea); }
+  .carta-grilla div { padding: .45rem .6rem .5rem; border-right: 1px solid var(--linea); border-bottom: 1px solid var(--linea); }
+  .carta-grilla .ancha { grid-column: 1 / -1; }
+  .carta-grilla dt { font-size: .75rem; line-height: 1.3; color: var(--gris-tex); }
+  .carta-grilla dd { margin: .15rem 0 0; font-size: 1rem; line-height: 1.3; }
+  .carta-grilla small { font-size: .7em; color: var(--gris-tex); }
+  .carta-nota { max-width: 440px; margin: 0 auto; font-size: .82rem; line-height: 1.45; color: var(--gris-tex); }
+  .cita { margin: 2.2rem 0 1.2rem; }
+  .cita blockquote { margin: 0; padding-left: 1.1rem; border-left: 2px solid var(--siena); font-style: italic; font-size: 1.1rem; }
+  .cita blockquote p { margin: 0; }
+  .cita figcaption { margin-top: .6rem; padding-left: 1.1rem; }
+  ol.pasos { padding-left: 1.4rem; margin: 0 0 1rem; }
+  ol.pasos li { margin-bottom: .7rem; }
+  ol.fuentes { padding-left: 1.4rem; margin: 0; font-size: .92rem; }
+  ol.fuentes li { margin-bottom: .6rem; }
+  dl.rs-glosario { margin: 0; }
+  dl.rs-glosario dt { margin-top: 1rem; }
+  dl.rs-glosario dd { margin: .2rem 0 0; color: var(--gris-tex); font-size: .95rem; }
+  a.rs-g { border-bottom-style: dotted; }
+  .tm-footer { background: var(--pie); color: var(--pie-tinta); padding: 2rem 1.5rem; font-size: .85rem; }
+  .tm-footer p { max-width: 760px; margin: 0 auto; color: var(--pie-suave); }
+  .tm-footer a { color: var(--pie-tinta); border-bottom-color: var(--pie-suave); }
+  @media (max-width: 900px) { body { font-size: 18px; } }
+  @media (max-width: 560px) {
+    dl.datos { grid-template-columns: 1fr; }
+    dl.datos dt { border-bottom: 0; padding-bottom: 0; }
+    dl.datos dd { padding-top: .1rem; }
+  }
+
+  /* Decisión 1B (20/11): 13,6 px como mínimo en pies de foto, fichas y notas; 15 px en todo lo demás */
+  .volver, .tm-ig { font-size: .95rem !important; }
+  svg text { font-family: var(--texto) !important; }
+  .carta-cab, .carta-pie, .carta-grilla dt, .carta-nota { font-size: .85rem; }
+  .carta-grilla small { font-size: .85em; }
+  /* Decisión 3A (20/11): crédito de una línea debajo de la foto */
+  .carta-credito { font-size: .85rem; line-height: 1.4; color: var(--gris-tex); margin: .45rem 0 0; }
+  .colofon { display: block; margin: .5rem auto 0; font-size: .85rem; }
+  /* Páginas índice y Palabra de taller (28/12/2026) */
+  ul.indice { list-style: none; padding: 0; margin: 0; }
+  ul.indice li { padding: .9rem 0; border-bottom: 1px solid var(--linea); }
+  ul.indice li:first-child { border-top: 1px solid var(--linea); }
+  ul.indice .ind-nombre { font-size: 1.15rem; }
+  ul.indice .ind-sub { display: block; color: var(--gris-tex); font-size: .95rem; margin-top: .15rem; }
+  .laminas { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.2rem 0; }
+  .laminas img { display: block; width: 100%; height: auto; }
+  @media (max-width: 560px) { .laminas { grid-template-columns: 1fr; } }
+  table.tabla { border-collapse: collapse; width: 100%; margin: 0 0 1rem; }
+  table.tabla th, table.tabla td { text-align: left; padding: .45rem .6rem .45rem 0; border-bottom: 1px solid var(--linea); }
+  table.tabla th { color: var(--gris-tex); font-weight: 400; }
+</style>
+</head>
+<body>
+<p class="volver"><a href="./">Volver al inicio</a></p>
+<header class="tm-hero">
+  <div class="tm-kicker">Palabra de taller · N.º 7</div>
+  <h1>Pendiente de fibra</h1>
+  <p class="tm-meta">En inglés, <i>slope of grain</i>. Cuánto se aparta la fibra del largo de la pieza.</p>
+</header>
+<main>
+  <article>
+    <p>Se expresa como proporción: «1 en 12» quiere decir que la fibra se corre 1 cm cada 12 cm de largo. Se mide siguiendo la fibra con una punta de trazar o con un marcador, no los anillos.</p>
+  </article>
+  <div class="tm-etiqueta">Cuánto resiste</div>
+  <article>
+    <p>Pesa más de lo que parece. Resistencia que conserva una pieza según la pendiente, comparada con una de fibra recta:</p>
+    <table class="tabla">
+      <thead><tr><th>Pendiente</th><th>Flexión</th><th>Golpe</th></tr></thead>
+      <tbody>
+        <tr><td>Recta</td><td>100 %</td><td>100 %</td></tr>
+        <tr><td>1 en 25</td><td>96 %</td><td>95 %</td></tr>
+        <tr><td>1 en 15</td><td>89 %</td><td>81 %</td></tr>
+        <tr><td>1 en 10</td><td>81 %</td><td>62 %</td></tr>
+        <tr><td>1 en 5</td><td>55 %</td><td>36 %</td></tr>
+      </tbody>
+    </table>
+    <p class="nota">A lo largo, en compresión, casi no cambia: 99 % con 1 en 10. Fuente: <i>Wood Handbook</i>, Forest Products Laboratory (EE. UU.).</p>
+  </article>
+  <div class="tm-etiqueta">En el banco</div>
+  <article>
+    <p>En patas, travesaños, mangos y piezas para curvar conviene buscar fibra recta, y al despiezar, alinear la pieza con la fibra y no con el canto de la tabla.</p>
+  </article>
+  <div class="tm-etiqueta">Las láminas</div>
+  <div class="laminas">
+    <img src="img/palabra7-1.jpg" width="720" height="900" loading="lazy" alt="Texto sobre fondo verde: «Pendiente de fibra», en inglés slope of grain. Cuánto se aparta la fibra del largo de la pieza.">
+    <img src="img/palabra7-2.jpg" width="720" height="900" loading="lazy" alt="Texto sobre fondo verde: «Cómo se expresa». Como proporción: «1 en 12» es 1 cm de desvío cada 12 cm de largo.">
+    <img src="img/palabra7-3.jpg" width="720" height="900" loading="lazy" alt="Texto sobre fondo verde: «Cómo se mide». Siguiendo la fibra con una punta de trazar o un marcador, no los anillos. Fuente: R. Bruce Hoadley, Understanding Wood, cap. 4.">
+    <img src="img/palabra7-4.jpg" width="720" height="900" loading="lazy" alt="Tabla sobre fondo verde: «Cuánto resiste». Resistencia a la flexión y al golpe según la pendiente: recta, 100 y 100 %; 1 en 25, 96 y 95 %; 1 en 15, 89 y 81 %; 1 en 10, 81 y 62 %; 1 en 5, 55 y 36 %. Fuente: Wood Handbook.">
+    <img src="img/palabra7-5.jpg" width="720" height="900" loading="lazy" alt="Texto sobre fondo verde: «En el banco». Fibra recta para patas, travesaños, mangos y piezas para curvar; despiezar alineado con la fibra.">
+  </div>
+  <div class="tm-etiqueta">Seguir leyendo</div>
+  <article>
+    <p>Pendiente de fibra y fibra cruzada están en el <a href="./?q=Pendiente%20de%20fibra#diccionario">diccionario inglés / español</a>, con los términos del capítulo 4 de <i>Understanding Wood</i>, de R. Bruce Hoadley. La otra Palabra de taller en el sitio: <a href="palabra_de_taller_fluencia.html">fluencia</a>. Para ver cómo se comporta la fibra de cada madera, las <a href="maderas_nativas.html">cartas de maderas nativas argentinas</a>.</p>
+  </article>
+</main>
+<footer class="tm-footer">
+  <p>Abel J. Anuzis · soydemadera.com · Diciembre 2026. Si encontrás un dato que no coincide, escribinos a hola@soydemadera.com.</p>
+  <p class="colofon">Compuesto en Schola SdM, derivada de TeX Gyre Schola (<a href="fonts/GUST-FONT-LICENSE.txt">licencia GUST</a>).</p>
+</footer>
+</body>
+</html>
