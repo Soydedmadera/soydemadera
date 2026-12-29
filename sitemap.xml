@@ -1,91 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- URLs sin .html: Cloudflare Pages redirige /archivo.html a /archivo -->
+<!-- URLs sin .html: Cloudflare Pages redirige /archivo.html a /archivo. lastmod = último cambio de contenido de la página. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://soydemadera.com/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/cuando_el_mueble_es_arte</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/historia_oficio_arte</loc>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/calculadora_pie_madera</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/conversor_imperial</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/tocar_madera_2026</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/diario_del_aprendiz</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/taller_digital</loc>
+    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/resena_loudon</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/estilos_del_mueble</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/casa_japonesa_morse</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/herramientas_de_corte</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://soydemadera.com/palabra_de_taller_fluencia</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://soydemadera.com/palabra_de_taller_pendiente_de_fibra</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/resena_griffith</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://soydemadera.com/maestros</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_dan_bursztyn</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_salvador_flores</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_german_plessl</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_lucas_del_giudice</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_gustav_breitler</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_fabian_kindgard</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_jose_luis_catalan</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/maestros_cierre_2026</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://soydemadera.com/maderas_nativas</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_palo_santo</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_quebracho_colorado</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_urunday</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_lapacho_negro</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_cedro_misionero</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_caroba</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://soydemadera.com/madera_petiribi</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
